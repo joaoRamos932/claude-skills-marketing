@@ -1,0 +1,6 @@
+{
+  "name": "motion-stack-wiring",
+  "version": "0.1.0",
+  "description": "website-motion-stack: wires GSAP, Lenis and React Bits together into every site you build. Uses the gsap, lenis and react-bits skills from web-motion-libraries.",
+  "author": {"name": "joao"}
+}

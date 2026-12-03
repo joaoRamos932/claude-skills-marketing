@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mcpmarket-me": {
+      "type": "http",
+      "url": "https://link.mcpmarket.com/<TON_USER>/toolkits/<TON_TOOLKIT_ID>/direct/mcp",
+      "headers": {
+        "Authorization": "Bearer <TA_CLE_MCPMARKET>"
+      }
+    }
+  }
+}

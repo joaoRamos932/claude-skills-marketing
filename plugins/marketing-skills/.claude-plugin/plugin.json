@@ -1,0 +1,12 @@
+{
+  "name": "marketing-skills",
+  "version": "1.2.0",
+  "description": "35 marketing skills for conversion optimization, SEO, copywriting, paid ads, analytics, growth, and revenue operations. Built by Corey Haines (coreyhaines31/marketingskills).",
+  "author": {
+    "name": "Corey Haines",
+    "url": "https://corey.co"
+  },
+  "homepage": "https://github.com/coreyhaines31/marketingskills",
+  "license": "MIT",
+  "keywords": ["marketing", "CRO", "SEO", "copywriting", "growth", "paid-ads", "email", "analytics"]
+}
