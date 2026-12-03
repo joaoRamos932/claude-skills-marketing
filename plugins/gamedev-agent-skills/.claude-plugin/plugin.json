@@ -1,0 +1,6 @@
+{
+  "name": "gamedev-agent-skills",
+  "version": "0.1.0",
+  "description": "Cross-engine game development skills (Godot, Unity, Unreal, Bevy, Phaser, PixiJS, three.js, Defold, LOVE, pygame, Ebitengine), disciplines, genres and shipping, with a gamedev-router entry point.",
+  "author": {"name": "joao"}
+}

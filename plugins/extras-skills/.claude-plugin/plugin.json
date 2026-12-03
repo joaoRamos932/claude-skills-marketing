@@ -1,0 +1,8 @@
+{
+  "name": "extras-skills",
+  "version": "0.1.0",
+  "description": "Extras: token optimizer protocols, MemOS skills, DESIGN.md library.",
+  "author": {
+    "name": "joao"
+  }
+}
