@@ -1,0 +1,8 @@
+{
+  "name": "bellair-prompt-skills",
+  "version": "0.1.0",
+  "description": "Bibliothèque de prompts de Patrick Bellair (La Dictature du Beau) convertie en 46 skills : prompts image et vidéo, méthodes d'amélioration de prompts, branding, growth, business, recrutement, WordPress, agents IA.",
+  "author": {
+    "name": "joao"
+  }
+}
