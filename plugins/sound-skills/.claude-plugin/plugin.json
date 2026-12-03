@@ -1,0 +1,8 @@
+{
+  "name": "sound-skills",
+  "version": "0.2.0",
+  "description": "earshot, real-sound, Freesound and Openverse search, and motion-sound-design (sound layer for every motion design render).",
+  "author": {
+    "name": "joao"
+  }
+}

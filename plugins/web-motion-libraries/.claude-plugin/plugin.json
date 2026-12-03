@@ -1,0 +1,8 @@
+{
+  "name": "web-motion-libraries",
+  "version": "0.1.0",
+  "description": "GSAP, Lenis and React Bits as skills, built from their official repositories.",
+  "author": {
+    "name": "joao"
+  }
+}

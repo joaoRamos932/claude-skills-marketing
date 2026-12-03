@@ -1,0 +1,8 @@
+{
+  "name": "trading-skills",
+  "version": "0.1.0",
+  "description": "tradermonty trading & market analysis skills (screeners, market environment, earnings, backtests).",
+  "author": {
+    "name": "joao"
+  }
+}
