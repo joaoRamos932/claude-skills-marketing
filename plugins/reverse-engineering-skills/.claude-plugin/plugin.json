@@ -1,0 +1,8 @@
+{
+  "name": "reverse-engineering-skills",
+  "version": "0.1.0",
+  "description": "REA reverse-engineer-anything skill (needs the REA MCP server for full use).",
+  "author": {
+    "name": "joao"
+  }
+}
