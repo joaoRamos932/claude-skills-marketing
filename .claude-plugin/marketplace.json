@@ -1,0 +1,299 @@
+{
+  "name": "joao-skills-pack",
+  "owner": {
+    "name": "joao"
+  },
+  "metadata": {
+    "description": "Pack de plugins et skills Claude (marketing, ads, sales, design, problem solving, dev, 3D...)"
+  },
+  "plugins": [
+    {
+      "name": "adobe-for-creativity",
+      "source": "./plugins/adobe-for-creativity",
+      "description": "Brings together Adobe Creative Cloud tools for images, vectors, design, and video. Edit multiple assets at once, adapt for different platforms, and complete multi-step creative workflows for polished results.",
+      "version": "3.2.0"
+    },
+    {
+      "name": "apollo",
+      "source": "./plugins/apollo",
+      "description": "3 pre-built skills that chain multiple Apollo APIs into complete sales workflows — no manual steps, no tab switching. Enrich any contact from a name, email, or LinkedIn URL. Prospect by describing your ICP in plain English and get ranked leads. Find, enrich, and load contacts into a sequence in one ",
+      "version": "0.1.0"
+    },
+    {
+      "name": "bellair-prompt-skills",
+      "source": "./plugins/bellair-prompt-skills",
+      "description": "Bibliothèque de prompts de Patrick Bellair (La Dictature du Beau) convertie en 46 skills : prompts image et vidéo, méthodes d'amélioration de prompts, branding, growth, business, recrutement, WordPress, agents IA.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "bio-research",
+      "source": "./plugins/bio-research",
+      "description": "Connect to preclinical research tools and databases (literature search, genomics analysis, target prioritization) to accelerate early-stage life sciences R&D",
+      "version": "1.2.0"
+    },
+    {
+      "name": "brand-voice",
+      "source": "./plugins/brand-voice",
+      "description": "Brand Voice transforms scattered brand materials into enforceable AI guardrails — automatically. It searches across Notion, Google Drive, Confluence, Gong, Slack, and meeting transcripts to distill your strongest brand signals into a single source of truth, then applies them to every piece of AI-gen",
+      "version": "1.1.0"
+    },
+    {
+      "name": "business-marketing-skills-2",
+      "source": "./plugins/business-marketing-skills-2",
+      "description": "Cogny marketing ops, ScaleBrick founder marketing, marketing research, didi business skills, AI real estate suite.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "client-room-skill",
+      "source": "./plugins/client-room-skill",
+      "description": "Lock 12 Claudes in a room until they find you paying clients: four ways to hunt, a secret vote, and your top 3 clients with proof and the first message to send. Free Claude Code skill.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "cloudflare",
+      "source": "./plugins/cloudflare",
+      "description": "Build, test, and deploy applications on Cloudflare with platform guidance Skills and the Cloudflare MCP server.",
+      "version": "1.0.4"
+    },
+    {
+      "name": "cloudinary",
+      "source": "./plugins/cloudinary",
+      "description": "Use Cloudinary directly in Claude. Upload, manage, optimize, and transform images and videos at scale using natural language.",
+      "version": "1.2.0"
+    },
+    {
+      "name": "cowork-plugin-management",
+      "source": "./plugins/cowork-plugin-management",
+      "description": "Create, customize, and manage plugins tailored to your organization's tools and workflows. Configure MCP servers, adjust plugin behavior, and adapt templates to match how your team works.",
+      "version": "0.2.2"
+    },
+    {
+      "name": "creative-3d-dev-skills",
+      "source": "./plugins/creative-3d-dev-skills",
+      "description": "Web 3D & animation, Blender (two suites), ComfyUI, Live2D, CAD/3D printing, 3D icons, 3dviz, ROCm, universal game modder, AIS-OS.",
+      "version": "0.1.1"
+    },
+    {
+      "name": "customer-support",
+      "source": "./plugins/customer-support",
+      "description": "Triage tickets, draft responses, escalate issues, and build your knowledge base. Research customer context and turn resolved issues into self-service content.",
+      "version": "1.3.0"
+    },
+    {
+      "name": "data",
+      "source": "./plugins/data",
+      "description": "Write SQL, explore datasets, and generate insights faster. Build visualizations and dashboards, and turn raw data into clear stories for stakeholders.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "design",
+      "source": "./plugins/design",
+      "description": "Accelerate design workflows — critique, design system management, UX writing, accessibility audits, research synthesis, and dev handoff. From exploration to pixel-perfect specs.",
+      "version": "1.2.0"
+    },
+    {
+      "name": "design-styles-skills",
+      "source": "./plugins/design-styles-skills",
+      "description": "67 visual style systems (bergside awesome-design-skills): minimal, brutalism, glassmorphism, editorial, retro, etc.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "design-ui-skills",
+      "source": "./plugins/design-ui-skills",
+      "description": "Design & UI: UI/UX Pro Max, UX/UI agent skills, design-partner prompts, hallmark, logo, motion, garden, Waza.",
+      "version": "0.1.1"
+    },
+    {
+      "name": "desktop-commander",
+      "source": "./plugins/desktop-commander",
+      "description": "MCP server for terminal commands, process management, and file operations across text files, code, PDF, DOCX, Excel, images, and structured data",
+      "version": "0.2.0"
+    },
+    {
+      "name": "engineering",
+      "source": "./plugins/engineering",
+      "description": "Streamline engineering workflows — standups, code review, architecture decisions, incident response, and technical documentation. Works with your existing tools or standalone.",
+      "version": "1.2.0"
+    },
+    {
+      "name": "enterprise-search",
+      "source": "./plugins/enterprise-search",
+      "description": "Search across all of your company's tools in one place. Find anything across email, chat, documents, and wikis without switching between apps.",
+      "version": "1.3.0"
+    },
+    {
+      "name": "extras-skills",
+      "source": "./plugins/extras-skills",
+      "description": "Extras: token optimizer protocols, MemOS skills, DESIGN.md library.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "figma",
+      "source": "./plugins/figma",
+      "description": "Plugin that includes the Figma MCP server and Skills for common workflows",
+      "version": "2.2.211"
+    },
+    {
+      "name": "finance",
+      "source": "./plugins/finance",
+      "description": "Streamline finance and accounting workflows, from journal entries and reconciliation to financial statements and variance analysis. Speed up audit prep, month-end close, and keeping your books clean.",
+      "version": "1.3.0"
+    },
+    {
+      "name": "gamedev-agent-skills",
+      "source": "./plugins/gamedev-agent-skills",
+      "description": "Cross-engine game development skills (Godot, Unity, Unreal, Bevy, Phaser, PixiJS, three.js, Defold, LOVE, pygame, Ebitengine), disciplines, genres and shipping, with a gamedev-router entry point.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "human-resources",
+      "source": "./plugins/human-resources",
+      "description": "Streamline people operations — recruiting, onboarding, performance reviews, compensation analysis, and policy guidance. Maintain compliance and keep your team running smoothly.",
+      "version": "1.3.0"
+    },
+    {
+      "name": "joao-standalone-skills",
+      "source": "./plugins/joao-standalone-skills",
+      "description": "Skills individuels (ads Meta, UGC, tests, 3D, dev, docs...) regroupés en un plugin.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "legal",
+      "source": "./plugins/legal",
+      "description": "Speed up contract review, NDA triage, and compliance workflows for in-house legal teams. Draft legal briefs, organize precedent research, and manage institutional knowledge.",
+      "version": "1.3.0"
+    },
+    {
+      "name": "marketing",
+      "source": "./plugins/marketing",
+      "description": "Create content, plan campaigns, and analyze performance across marketing channels. Maintain brand voice consistency, track competitors, and report on what's working.",
+      "version": "1.2.0"
+    },
+    {
+      "name": "marketing-growth-skills",
+      "source": "./plugins/marketing-growth-skills",
+      "description": "Marketing: coreyhaines31 marketingskills, paid/SEO skills (irinabuht12), AI marketing suite (zubair-trabzada).",
+      "version": "0.1.1"
+    },
+    {
+      "name": "marketing-skills",
+      "source": "./plugins/marketing-skills",
+      "description": "35 marketing skills for conversion optimization, SEO, copywriting, paid ads, analytics, growth, and revenue operations. Built by Corey Haines (coreyhaines31/marketingskills).",
+      "version": "1.2.0"
+    },
+    {
+      "name": "mcpmarket-me",
+      "source": "./plugins/mcpmarket-me",
+      "description": "Connect your Claude Code sessions to MCPmarket skills via MCP. Syncs baseline skills to local filesystem and provides on-demand skill search.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "motion-stack-wiring",
+      "source": "./plugins/motion-stack-wiring",
+      "description": "website-motion-stack: wires GSAP, Lenis and React Bits together into every site you build. Uses the gsap, lenis and react-bits skills from web-motion-libraries.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "operations",
+      "source": "./plugins/operations",
+      "description": "Optimize business operations — vendor management, process documentation, change management, capacity planning, and compliance tracking. Keep your organization running efficiently.",
+      "version": "1.3.0"
+    },
+    {
+      "name": "pdf-viewer",
+      "source": "./plugins/pdf-viewer",
+      "description": "View, annotate, and sign PDFs in a live interactive viewer. Mark up contracts, fill forms with visual feedback, stamp approvals, and place signatures — then download the annotated copy.",
+      "version": "0.2.0"
+    },
+    {
+      "name": "planetscale",
+      "source": "./plugins/planetscale",
+      "description": "An authenticated hosted MCP server that accesses your PlanetScale organizations, databases, branches, schema, and Insights data.",
+      "version": "1.1.1"
+    },
+    {
+      "name": "product-management",
+      "source": "./plugins/product-management",
+      "description": "Write feature specs, plan roadmaps, and synthesize user research faster. Keep stakeholders updated and stay ahead of the competitive landscape.",
+      "version": "1.2.0"
+    },
+    {
+      "name": "productivity",
+      "source": "./plugins/productivity",
+      "description": "Manage tasks, plan your day, and build up memory of important context about your work. Syncs with your calendar, email, and chat to keep everything organized and on track.",
+      "version": "1.3.1"
+    },
+    {
+      "name": "rampstack-agency-skills",
+      "source": "./plugins/rampstack-agency-skills",
+      "description": "Rampstack agency skills: brand, SEO, CRO, content, product, ops and web engineering.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "reverse-engineering-skills",
+      "source": "./plugins/reverse-engineering-skills",
+      "description": "REA reverse-engineer-anything skill (needs the REA MCP server for full use).",
+      "version": "0.1.0"
+    },
+    {
+      "name": "roblox-dev-skills",
+      "source": "./plugins/roblox-dev-skills",
+      "description": "23 Roblox development skills by EL4CTEO (Luau, architecture, data stores, networking, security, UI, monetization, Studio MCP, Open Cloud...), checked against Studio 0.743.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "roblox-extra-skills",
+      "source": "./plugins/roblox-extra-skills",
+      "description": "Roblox game design, economy, growth, liveops, publishing and QA skills (AshExplained) plus asset generation pipelines for 3D models, textures, maps, SFX and VFX (SyphoDev).",
+      "version": "0.1.0"
+    },
+    {
+      "name": "sales",
+      "source": "./plugins/sales",
+      "description": "Sales skills that work with the tools your team already uses - your CRM, email, calendar, chat and call recorder - or with uploaded files. Prep calls, summarize and follow up, research accounts, review deals and pipeline, and write the forecast. When you ask, it can update CRM records, create email ",
+      "version": "2.1.0"
+    },
+    {
+      "name": "sales-playbook-skills",
+      "source": "./plugins/sales-playbook-skills",
+      "description": "Sales playbook knowledge from Harvey (Roshin Jose fork): prospecting, qualification, cold email, LinkedIn, objections, offers, signals.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "sanity",
+      "source": "./plugins/sanity-plugin",
+      "description": "Sanity plugin for Claude Code with MCP server, agent skills, agent rules, and slash commands.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "slack-by-salesforce",
+      "source": "./plugins/slack-by-salesforce",
+      "description": "Official Slack MCP server for interactive and collaborative workflows. Surface insights, draft messages, and engage teams directly within Slack from Claude Cowork.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "sound-skills",
+      "source": "./plugins/sound-skills",
+      "description": "earshot, real-sound, Freesound and Openverse search, and motion-sound-design (sound layer for every motion design render).",
+      "version": "0.2.0"
+    },
+    {
+      "name": "trading-skills",
+      "source": "./plugins/trading-skills",
+      "description": "tradermonty trading & market analysis skills (screeners, market environment, earnings, backtests).",
+      "version": "0.1.0"
+    },
+    {
+      "name": "web-motion-libraries",
+      "source": "./plugins/web-motion-libraries",
+      "description": "GSAP, Lenis and React Bits as skills, built from their official repositories.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "wix",
+      "source": "./plugins/wix",
+      "description": "Build your entire site and buy a domain right from the chat. Just ask Wix for the website you want, including all the functionality you need, and get a complete, business-ready site generated for you in minutes. You can also connect the perfect custom domain to your site and manage everything seamle",
+      "version": "1.41.8"
+    }
+  ]
+}
